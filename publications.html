@@ -118,6 +118,37 @@ You may find the following legend useful:<br/>
 
 <h3><font color="B22222">2026:</font></h3>
 
+<p data-topic="Switched/Hybrid Systems,Stability,Nonlinear Analysis,Networks,Data-driven" data-type="Preprint" data-year="2026"><b>[C47] Time-Scale-Separated Adaptive Synchronization of Van der Pol Oscillators under Frequently Sampled Couplings</b><br/>
+    A. Tanwani<br/>
+     <i>IEEE Conference on Decision and Control</i>, 2026.<br/>
+     <a href="javascript:ExpandCollapse('absAdapNetsSamp')">Abstract</a>&nbsp;&nbsp;
+     <a href="refs/hybrid_adapt_CDC26Long.pdf"> Long version </a>&nbsp;&nbsp;
+     <a href="https://hal.science/hal-05746771"> Preprint (HAL) </a></p>
+<div class="mid" id="absAdapNetsSamp" style="display:none"><p><font size="2">
+    We consider a network of Van der Pol oscillators with unknown parameters, where coupling and parameter updates are applied at possibly aperiodic sampling instants. A sequence of coordinate transformations, combining the classical average/disagreement decomposition with a jump-compensated parameter transformation, reveals the different time scales of the closed-loop dynamics and yields a convenient hybrid multi-scale representation. This structure allows us to analyze the reduced dynamics and the boundary-layer dynamics separately using singular-perturbation arguments for hybrid systems. The reduced dynamics comprise an averaged Van der Pol oscillator together with a parameter-disagreement subsystem driven by a persistently exciting regressor, while the boundary layer is governed by a contractive disagreement map. We show that, for sufficiently frequent communication and suitable coupling and adaptation gains, the oscillator states synchronize asymptotically and the parameter estimates converge to a common constant value.
+</font></p></div>
+            
+<p data-topic="Filtering,Data-driven,Optimization" data-type="Preprint" data-year="2026"><b>[C46] A Pseudo-Maximum Likelihood Estimator for Nonlinear Diffusions via Projected Gaussian Transition Kernels</b><br/>
+    S.P. Chhatoi, A. Tanwani<br/>
+     <i>IEEE Conference on Decision and Control</i>, 2026.<br/>
+     <a href="javascript:ExpandCollapse('absPseudoMLE26')">Abstract</a>&nbsp;&nbsp;
+     <a href="refs/pseudoMLE_CDC26.pdf"> Final submission </a>&nbsp;&nbsp;
+     <a href="https://hal.science/hal-05751127"> Preprint (HAL) </a></p>
+<div class="mid" id="absPseudoMLE26" style="display:none"><p><font size="2">
+    For a class of nonlinear stochastic dynamical systems, we consider the problem of estimating the unknown parameters using the observations of the state process. Our approach relies on first constructing a Gaussian surrogate of the nonlinear process using the variational inference. In particular, the parameters of the surrogate model are obtained by minimizing the Kullback-Leibler (KL) divergence between the joint state transition distributions of the two models. We then use the explicit form of the optimal surrogate distribution to propose a pseudo-likelihood function. The unknown parameters are estimated by maximizing this likelihood function. To assess the performance of this algorithm, we prove consistency by studying the asymptotic behavior with respect to the number of samples. A scalar nonlinear example illustrates the method and compares it with an Euler pseudo-likelihood.
+</font></p></div>
+            
+<p data-topic="Filtering,Stability,Random Sampling" data-type="Preprint" data-year="2025"><b>[J38] Asymptotics of Ensemble Filters for Linear Stochastic Systems with Poisson-Sampled Observations</b><br/>
+     O. Yufereva,  A. Tanwani<br/>
+     <i>Mathematics of Control, Signals, and Systems, Accepted. To appear, 2027</i>, 2025.<br/>
+     <a href="javascript:ExpandCollapse('absEnKfPoisson25')">Abstract</a>&nbsp;&nbsp;
+     <a href="refs/jnlPoissonEnKF_pre.pdf"> Manuscript</a>&nbsp;&nbsp;
+     <a href="refs/jnlPoissonEnKF.pdf"> Manuscript</a>&nbsp;&nbsp;
+     <a href="https://laas.hal.science/hal-05402213">HAL link</a></p>
+<div class="mid" id="absEnKfPoisson25" style="display:none"><p><font size="2">
+    For continuous-time linear stochastic dynamical systems driven by Wiener processes, we consider the problem of designing ensemble filters when the observation process is randomly time-sampled. For the design of ensemble filters, we consider a class of continuous-discrete diffusion processes with additive Gaussian noise and several design parameters, which are used to describe the evolution of the individual particles in the ensemble. These particles are coupled through the empirical covariance, and in some cases empirical mean as well, and require less computations for implementation than the optimal ones based on solving Riccati differential equations. For different choices of parameters, we can recover some common design techniques from the literature. Our focus in this work is on analyzing the asymptotic (in time) performance of these filters for sufficiently large number of particles. Using appropriate analysis tools, we derive differential equations to describe the expectation of empirical mean and sample covariance of the ensemble filters with respect to the sampling process and noise. The solutions of these differential equations (describing empirical moments) are shown to converge asymptotically to the mean and covariance of the optimal filter under certain conditions on the mean sampling rate of the observation process, and as the number of particles tends to infinity.
+</font></p></div>  
+            
 <p data-topic="Filtering,Data-driven,Random Sampling,Learning" data-type="Journal" data-year="2026"><b>[J37] Bayesian Learning for Poisson-Sampled Kalman Filtering: Posterior Consistency and Covariance Recovery</b><br/>
     A. Tanwani<br/>
      <i>IEEE Open Journal of Control Systems</i>, 2026.<br/>
@@ -180,17 +211,6 @@ You may find the following legend useful:<br/>
 
 
 <h3><font color="B22222">2025:</font></h3>
-
-<p data-topic="Filtering,Stability,Random Sampling" data-type="Preprint" data-year="2025"><b>[pJxx] Asymptotics of Ensemble Filters for Linear Stochastic Systems with Poisson-Sampled Observations</b><br/>
-     O. Yufereva,  A. Tanwani<br/>
-     <i>Submitted for Publication</i>, 2025.<br/>
-     <a href="javascript:ExpandCollapse('absEnKfPoisson25')">Abstract</a>&nbsp;&nbsp;
-     <a href="refs/jnlPoissonEnKF_pre.pdf"> Manuscript</a>&nbsp;&nbsp;
-     <a href="refs/jnlPoissonEnKF.pdf"> Manuscript</a>&nbsp;&nbsp;
-     <a href="https://laas.hal.science/hal-05402213">HAL link</a></p>
-<div class="mid" id="absEnKfPoisson25" style="display:none"><p><font size="2">
-    For continuous-time linear stochastic dynamical systems driven by Wiener processes, we consider the problem of designing ensemble filters when the observation process is randomly time-sampled. For the design of ensemble filters, we consider a class of continuous-discrete diffusion processes with additive Gaussian noise and several design parameters, which are used to describe the evolution of the individual particles in the ensemble. These particles are coupled through the empirical covariance, and in some cases empirical mean as well, and require less computations for implementation than the optimal ones based on solving Riccati differential equations. For different choices of parameters, we can recover some common design techniques from the literature. Our focus in this work is on analyzing the asymptotic (in time) performance of these filters for sufficiently large number of particles. Using appropriate analysis tools, we derive differential equations to describe the expectation of empirical mean and sample covariance of the ensemble filters with respect to the sampling process and noise. The solutions of these differential equations (describing empirical moments) are shown to converge asymptotically to the mean and covariance of the optimal filter under certain conditions on the mean sampling rate of the observation process, and as the number of particles tends to infinity.
-</font></p></div>
 
 <p data-topic="Nonsmooth Systems,Optimal Control" data-type="Preprint" data-year="2025"><b>[pJxx] Optimal Control of State Constrained Systems via Measure Relaxations and Polynomial Optimization</b><br/>
      S.P. Chhatoi,  A. Tanwani, D. Henrion<br/>
